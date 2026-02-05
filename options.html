@@ -1,0 +1,39 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <title>Focus 15 — Options</title>
+    <style>
+      body { font-family: system-ui, sans-serif; margin: 30px; max-width: 760px; }
+      textarea { width: 100%; height: 180px; font-family: ui-monospace, SFMono-Regular, Menlo, monospace; }
+      input[type="number"] { width: 80px; }
+      .row { margin: 14px 0; }
+      .hint { color: #666; font-size: 13px; }
+      button { padding: 10px 14px; border-radius: 10px; border: 1px solid #ccc; background: #fff; cursor: pointer; }
+      button:hover { background: #f5f5f5; }
+      .ok { color: green; }
+    </style>
+  </head>
+  <body>
+    <h1>Focus 15 — Options</h1>
+
+    <div class="row">
+      <label><strong>Daily limit (minutes)</strong></label><br />
+      <input id="limit" type="number" min="1" max="600" />
+      <div class="hint">Total time per day across all blocked sites.</div>
+    </div>
+
+    <div class="row">
+      <label><strong>Blocked domains (one per line)</strong></label><br />
+      <textarea id="domains" placeholder="youtube.com&#10;reddit.com&#10;x.com"></textarea>
+      <div class="hint">Use domains only (no https://, no paths). Subdomains are included automatically.</div>
+    </div>
+
+    <div class="row">
+      <button id="save">Save</button>
+      <span id="status" style="margin-left: 10px;"></span>
+    </div>
+
+    <script src="options.js"></script>
+  </body>
+</html>
